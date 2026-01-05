@@ -1,0 +1,42 @@
+{
+    "name": "ila.gexf",
+    "number of nodes": 1380,
+    "number of edges": 3361,
+    "type": {
+        "GND": 5,
+        "LUT4": 83,
+        "LUT2": 34,
+        "LUT6": 236,
+        "LUT3": 71,
+        "VCC": 2,
+        "LUT1": 11,
+        "LUT5": 87,
+        "FDRE": 763,
+        "RAMB18E1": 1,
+        "SRL16E": 6,
+        "SRLC32E": 22,
+        "SRLC16E": 2,
+        "CARRY4": 13,
+        "CFGLUT5": 32,
+        "FDSE": 11,
+        "MUXF7": 1
+    },
+    "module": {
+        "top_module": {
+            "label": "0",
+            "nodes": 1
+        },
+        "inst": {
+            "label": "0",
+            "nodes": 1239
+        },
+        "ila_core_inst/u_ila_regs/U_XSDB_SLAVE": {
+            "label": "0",
+            "nodes": 123
+        },
+        "ila_core_inst/u_ila_regs/reg_890": {
+            "label": "0",
+            "nodes": 17
+        }
+    }
+}

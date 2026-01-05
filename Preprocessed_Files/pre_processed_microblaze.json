@@ -1,0 +1,41 @@
+{
+    "name": "microblaze.gexf",
+    "number of nodes": 11730,
+    "number of edges": 21443,
+    "type": {
+        "GND": 111,
+        "LUT6": 1241,
+        "LUT4": 556,
+        "LUT2": 253,
+        "LUT5": 629,
+        "LUT3": 618,
+        "LUT1": 47,
+        "MUXF7": 176,
+        "MUXF8": 4,
+        "FDRE": 7327,
+        "LUT6_2": 80,
+        "CARRY4": 153,
+        "FDSE": 65,
+        "DSP48E1": 4,
+        "RAM32M": 16,
+        "SRLC32E": 33,
+        "SRL16E": 178,
+        "AND2B1L": 4,
+        "RAMB36E1": 11,
+        "FDCE": 172,
+        "SRLC16E": 7,
+        "RAM32X1D": 32,
+        "RAM64M": 11,
+        "VCC": 2
+    },
+    "module": {
+        "top_module": {
+            "label": "NA",
+            "nodes": 1
+        },
+        "U0": {
+            "label": "NA",
+            "nodes": 11729
+        }
+    }
+}

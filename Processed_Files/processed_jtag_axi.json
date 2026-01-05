@@ -1,0 +1,37 @@
+{
+    "name": "jtag_axi.gexf",
+    "number of nodes": 2264,
+    "number of edges": 4446,
+    "type": {
+        "GND": 3,
+        "LUT6": 129,
+        "LUT2": 109,
+        "LUT3": 106,
+        "LUT4": 96,
+        "VCC": 2,
+        "FDRE": 1285,
+        "LUT5": 91,
+        "FDSE": 16,
+        "LUT1": 18,
+        "FDCE": 314,
+        "FDPE": 44,
+        "RAMB36E1": 2,
+        "RAMB18E1": 1,
+        "RAM64M": 40,
+        "RAM64X1D": 8
+    },
+    "module": {
+        "top_module": {
+            "label": "0",
+            "nodes": 1
+        },
+        "inst": {
+            "label": "0",
+            "nodes": 2190
+        },
+        "jtag_axi_engine_u/U_XSDB_SLAVE": {
+            "label": "0",
+            "nodes": 73
+        }
+    }
+}

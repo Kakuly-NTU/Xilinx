@@ -1,0 +1,15 @@
+# Graph / dataset artifacts
+*.gexf
+*.pt
+*.pth
+ 
+# Common experiment outputs
+*.csv
+*.log
+work_dirs*/
+Inference_Output*/
+Test_Preprocessed_Files/
+Test_Raw_Files/
+Data_xilinx_*/inference/
+Data_xilinx_*/**/processed/
+Data_xilinx_*/**/raw/

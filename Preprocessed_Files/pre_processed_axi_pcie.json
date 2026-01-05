@@ -1,0 +1,43 @@
+{
+    "name": "axi_pcie.gexf",
+    "number of nodes": 24379,
+    "number of edges": 66832,
+    "type": {
+        "GND": 23,
+        "VCC": 2,
+        "LUT2": 2046,
+        "LUT6": 3768,
+        "LUT3": 2129,
+        "LUT5": 1874,
+        "MUXF7": 233,
+        "LUT1": 2262,
+        "LUT4": 2145,
+        "CARRY4": 791,
+        "FDRE": 8870,
+        "FDSE": 121,
+        "BUFG": 5,
+        "MMCME2_ADV": 1,
+        "BUFGCTRL": 1,
+        "SRLC32E": 7,
+        "GTXE2_CHANNEL": 1,
+        "GTXE2_COMMON": 1,
+        "FDCE": 9,
+        "PCIE_2_1": 1,
+        "RAMB36E1": 15,
+        "RAM32X1D": 10,
+        "RAM32M": 28,
+        "FDPE": 28,
+        "RAMB18E1": 2,
+        "MUXF8": 6
+    },
+    "module": {
+        "top_module": {
+            "label": "NA",
+            "nodes": 2
+        },
+        "inst": {
+            "label": "NA",
+            "nodes": 24377
+        }
+    }
+}

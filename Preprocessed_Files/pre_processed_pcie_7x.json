@@ -1,0 +1,38 @@
+{
+    "name": "pcie_7x.gexf",
+    "number of nodes": 2021,
+    "number of edges": 4610,
+    "type": {
+        "GND": 2,
+        "VCC": 2,
+        "LUT6": 229,
+        "LUT2": 101,
+        "LUT5": 194,
+        "LUT3": 169,
+        "LUT1": 94,
+        "LUT4": 84,
+        "CARRY4": 18,
+        "MUXF7": 11,
+        "MUXF8": 1,
+        "FDRE": 1060,
+        "FDSE": 26,
+        "BUFG": 1,
+        "SRLC32E": 7,
+        "GTXE2_CHANNEL": 1,
+        "GTXE2_COMMON": 1,
+        "FDCE": 9,
+        "PCIE_2_1": 1,
+        "RAMB36E1": 8,
+        "FDPE": 2
+    },
+    "module": {
+        "top_module": {
+            "label": "NA",
+            "nodes": 2
+        },
+        "inst": {
+            "label": "NA",
+            "nodes": 2019
+        }
+    }
+}

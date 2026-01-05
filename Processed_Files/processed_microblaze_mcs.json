@@ -1,0 +1,33 @@
+{
+    "name": "microblaze_mcs.gexf",
+    "number of nodes": 1012,
+    "number of edges": 3517,
+    "type": {
+        "GND": 22,
+        "LUT6": 146,
+        "LUT2": 43,
+        "LUT3": 40,
+        "FDRE": 260,
+        "LUT1": 4,
+        "LUT4": 188,
+        "LUT5": 42,
+        "MUXF7": 40,
+        "VCC": 2,
+        "FDSE": 18,
+        "RAMB36E1": 2,
+        "LUT6_2": 79,
+        "CARRY4": 19,
+        "SRL16E": 43,
+        "RAM32X1D": 64
+    },
+    "module": {
+        "top_module": {
+            "label": "0",
+            "nodes": 1
+        },
+        "U0": {
+            "label": "0",
+            "nodes": 1011
+        }
+    }
+}

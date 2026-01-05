@@ -1,0 +1,427 @@
+{
+    "name": "mb_axi_pcie_jtag_ila.gexf",
+    "number of nodes": 110402,
+    "number of edges": 295766,
+    "type": {
+        "GND": 301,
+        "VCC": 74,
+        "LUT3": 10916,
+        "LUT4": 6691,
+        "LUT2": 5384,
+        "LUT5": 9862,
+        "LUT6": 16441,
+        "LUT1": 3429,
+        "CARRY4": 1572,
+        "FDSE": 910,
+        "SRL16E": 650,
+        "FDRE": 48354,
+        "MUXF7": 977,
+        "BUFG": 15,
+        "IBUF": 2,
+        "RAM32X1S": 4,
+        "FDCE": 1510,
+        "FDPE": 570,
+        "RAM32M": 600,
+        "RAMB36E1": 73,
+        "MUXF8": 69,
+        "MMCME2_ADV": 2,
+        "BUFGCTRL": 1,
+        "SRLC32E": 960,
+        "GTXE2_CHANNEL": 4,
+        "GTXE2_COMMON": 1,
+        "PCIE_2_1": 1,
+        "RAM32X1D": 135,
+        "RAMB18E1": 4,
+        "STARTUPE2": 1,
+        "ODDR": 18,
+        "SRLC16E": 9,
+        "CFGLUT5": 272,
+        "RAM64M": 51,
+        "RAM64X1D": 8,
+        "BSCANE2": 1,
+        "LUT6_2": 108,
+        "DSP48E1": 4,
+        "AND2B1L": 18,
+        "XADC": 1,
+        "IBUFDS": 1,
+        "PLLE2_ADV": 1,
+        "BUFH": 1,
+        "IDELAYCTRL": 1,
+        "OBUF": 24,
+        "OBUFT": 8,
+        "IOBUF_DCIEN": 64,
+        "IDDR": 8,
+        "IOBUFDS_DIFF_OUT_DCIEN": 8,
+        "IDELAYE2": 64,
+        "ISERDESE2": 64,
+        "OSERDESE2": 103,
+        "IN_FIFO": 8,
+        "OUT_FIFO": 11,
+        "PHASER_IN_PHY": 8,
+        "PHASER_OUT_PHY": 11,
+        "PHASER_REF": 3,
+        "PHY_CONTROL": 3,
+        "OBUFDS": 1,
+        "OR2L": 2,
+        "IBUFDS_GTE2": 1,
+        "IOBUF": 4
+    },
+    "module": {
+        "design_1_i": {
+            "label": "0",
+            "nodes": 2
+        },
+        "axi_cdma_0": {
+            "label": "0",
+            "nodes": 1
+        },
+        "axi_cdma_0/U0": {
+            "label": "0",
+            "nodes": 2734
+        },
+        "axi_ethernetlite_0": {
+            "label": "0",
+            "nodes": 1415
+        },
+        "axi_pcie_0": {
+            "label": "0",
+            "nodes": 2
+        },
+        "axi_pcie_0/inst": {
+            "label": "0",
+            "nodes": 34966
+        },
+        "comp_axi_pcie_mm_s/comp_AXI_MM_S_MasterBridge/comp_axi_mm_s_masterbridge_rd/comp_axi_s_masterbridge_rd/data_width_128.tlplengthcntr_inst": {
+            "label": "0",
+            "nodes": 27
+        },
+        "comp_axi_pcie_mm_s/comp_AXI_MM_S_MasterBridge/comp_axi_mm_s_masterbridge_rd/comp_axi_s_masterbridge_rd/data_width_128.tlplengthcntr_var_inst": {
+            "label": "0",
+            "nodes": 27
+        },
+        "axi_quad_spi_0": {
+            "label": "0",
+            "nodes": 2
+        },
+        "axi_quad_spi_0/U0": {
+            "label": "0",
+            "nodes": 950
+        },
+        "axi_timer_0": {
+            "label": "0",
+            "nodes": 669
+        },
+        "axi_uart16550_0": {
+            "label": "0",
+            "nodes": 1
+        },
+        "axi_uart16550_0/U0": {
+            "label": "0",
+            "nodes": 728
+        },
+        "cdma_intercon": {
+            "label": "0",
+            "nodes": 1
+        },
+        "cdma_intercon/xbar": {
+            "label": "0",
+            "nodes": 1
+        },
+        "cdma_intercon/xbar/inst": {
+            "label": "0",
+            "nodes": 1297
+        },
+        "ila_0": {
+            "label": "0",
+            "nodes": 1
+        },
+        "ila_0/inst": {
+            "label": "0",
+            "nodes": 6517
+        },
+        "ila_core_inst/u_ila_regs/U_XSDB_SLAVE": {
+            "label": "0",
+            "nodes": 123
+        },
+        "ila_core_inst/u_ila_regs/reg_890": {
+            "label": "0",
+            "nodes": 17
+        },
+        "jtag_axi_0/inst": {
+            "label": "0",
+            "nodes": 2190
+        },
+        "jtag_axi_engine_u/U_XSDB_SLAVE": {
+            "label": "0",
+            "nodes": 73
+        },
+        "mdm_1": {
+            "label": "0",
+            "nodes": 2
+        },
+        "mdm_1/U0": {
+            "label": "0",
+            "nodes": 230
+        },
+        "mem_intercon": {
+            "label": "0",
+            "nodes": 1
+        },
+        "m00_couplers/auto_cc": {
+            "label": "0",
+            "nodes": 1
+        },
+        "m00_couplers/auto_cc/inst": {
+            "label": "0",
+            "nodes": 3
+        },
+        "m00_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi": {
+            "label": "0",
+            "nodes": 1540
+        },
+        "mem_intercon/m00_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 1
+        },
+        "mem_intercon/m00_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 1446
+        },
+        "gen_downsizer.gen_simple_downsizer.axi_downsizer_inst/USE_READ.read_addr_inst/cmd_queue/inst/fifo_gen_inst": {
+            "label": "0",
+            "nodes": 145
+        },
+        "gen_downsizer.gen_simple_downsizer.axi_downsizer_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst": {
+            "label": "0",
+            "nodes": 103
+        },
+        "gen_downsizer.gen_simple_downsizer.axi_downsizer_inst/USE_WRITE.write_addr_inst/cmd_queue/inst/fifo_gen_inst": {
+            "label": "0",
+            "nodes": 146
+        },
+        "mem_intercon/s00_couplers/auto_us": {
+            "label": "0",
+            "nodes": 1
+        },
+        "mem_intercon/s00_couplers/auto_us/inst": {
+            "label": "0",
+            "nodes": 1834
+        },
+        "s01_couplers/auto_us": {
+            "label": "0",
+            "nodes": 2
+        },
+        "s01_couplers/auto_us/inst": {
+            "label": "0",
+            "nodes": 954
+        },
+        "s04_couplers/auto_us": {
+            "label": "0",
+            "nodes": 1
+        },
+        "s04_couplers/auto_us/inst": {
+            "label": "0",
+            "nodes": 1886
+        },
+        "mem_intercon/xbar": {
+            "label": "0",
+            "nodes": 1
+        },
+        "mem_intercon/xbar/inst": {
+            "label": "0",
+            "nodes": 2498
+        },
+        "microblaze_0": {
+            "label": "1",
+            "nodes": 1
+        },
+        "microblaze_0/U0": {
+            "label": "1",
+            "nodes": 11795
+        },
+        "microblaze_0_axi_intc": {
+            "label": "0",
+            "nodes": 1
+        },
+        "microblaze_0_axi_intc/U0": {
+            "label": "0",
+            "nodes": 481
+        },
+        "microblaze_0_axi_periph/m00_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 2
+        },
+        "microblaze_0_axi_periph/m00_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 204
+        },
+        "m01_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m01_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 204
+        },
+        "m02_couplers/auto_cc": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m02_couplers/auto_cc/inst": {
+            "label": "0",
+            "nodes": 3
+        },
+        "m02_couplers/auto_cc/inst/gen_clock_conv.gen_async_conv.asyncfifo_axi": {
+            "label": "0",
+            "nodes": 1104
+        },
+        "m02_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m02_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 204
+        },
+        "m03_couplers/auto_pc": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m03_couplers/auto_pc/inst": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m03_couplers/auto_us": {
+            "label": "0",
+            "nodes": 1
+        },
+        "m03_couplers/auto_us/inst": {
+            "label": "0",
+            "nodes": 1797
+        },
+        "m04_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m04_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 185
+        },
+        "m05_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m05_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 185
+        },
+        "m06_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m06_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 204
+        },
+        "m07_couplers/auto_ds": {
+            "label": "0",
+            "nodes": 2
+        },
+        "m07_couplers/auto_ds/inst": {
+            "label": "0",
+            "nodes": 204
+        },
+        "microblaze_0_axi_periph/s00_couplers/auto_us": {
+            "label": "0",
+            "nodes": 2
+        },
+        "microblaze_0_axi_periph/s00_couplers/auto_us/inst": {
+            "label": "0",
+            "nodes": 74
+        },
+        "microblaze_0_axi_periph/xbar": {
+            "label": "0",
+            "nodes": 2
+        },
+        "microblaze_0_axi_periph/xbar/inst": {
+            "label": "0",
+            "nodes": 729
+        },
+        "microblaze_0_local_memory/dlmb_bram_if_cntlr": {
+            "label": "0",
+            "nodes": 1
+        },
+        "microblaze_0_local_memory/dlmb_bram_if_cntlr/U0": {
+            "label": "0",
+            "nodes": 11
+        },
+        "microblaze_0_local_memory/dlmb_v10/U0": {
+            "label": "0",
+            "nodes": 3
+        },
+        "microblaze_0_local_memory/ilmb_bram_if_cntlr": {
+            "label": "0",
+            "nodes": 1
+        },
+        "microblaze_0_local_memory/ilmb_bram_if_cntlr/U0": {
+            "label": "0",
+            "nodes": 11
+        },
+        "microblaze_0_local_memory/ilmb_v10/U0": {
+            "label": "0",
+            "nodes": 3
+        },
+        "microblaze_0_local_memory/lmb_bram": {
+            "label": "0",
+            "nodes": 1
+        },
+        "microblaze_0_local_memory/lmb_bram/U0": {
+            "label": "0",
+            "nodes": 34
+        },
+        "mig_7series_0": {
+            "label": "0",
+            "nodes": 28716
+        },
+        "pcie_intercon": {
+            "label": "0",
+            "nodes": 1
+        },
+        "pcie_intercon/xbar": {
+            "label": "0",
+            "nodes": 1
+        },
+        "pcie_intercon/xbar/inst": {
+            "label": "0",
+            "nodes": 1465
+        },
+        "proc_sys_reset_0": {
+            "label": "0",
+            "nodes": 69
+        },
+        "rst_axi_pcie_0_62M": {
+            "label": "0",
+            "nodes": 69
+        },
+        "rst_mig_7series_0_100M": {
+            "label": "0",
+            "nodes": 69
+        },
+        "util_ds_buf_0": {
+            "label": "0",
+            "nodes": 1
+        },
+        "util_ds_buf_0/U0": {
+            "label": "0",
+            "nodes": 2
+        },
+        "xlconstant_0": {
+            "label": "0",
+            "nodes": 1
+        },
+        "top_module": {
+            "label": "0",
+            "nodes": 4
+        }
+    }
+}
